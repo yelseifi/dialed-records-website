@@ -17,15 +17,22 @@ if (HAS_ANIM) {
    top-down spotlight. Points at a RELEASES entry by catalog. After `until`
    (YYYY-MM-DD) the hero goes back to the logo on its own; null turns it off. */
 const FEATURED = {
-  catalog: 'DRX029',
-  image: 'images/release-drx029-lg.jpg',
-  out: '2026-11-20', // release day: the label reads "Out Nov 20" before it, then `label`
-  until: '2026-12-18',
+  catalog: 'DRXART26',
+  image: 'images/release-drxart26-lg.jpg',
+  out: '2026-12-04', // release day: the label reads "Out Dec 4" before it, then `label`
+  until: '2027-01-01',
   label: 'Out Now', // sits beside the catalog code; '' for none
   holdSeconds: 30, // how long the light stays on before handing back to the logo
 };
 
 const RELEASES = [
+  {
+    catalog: 'DRXART26',
+    title: "DRX Art Basel '26",
+    artist: 'Various Artists',
+    image: 'images/release-drxart26.jpg',
+    beatport: 'https://lnk.to/Rao2Me',
+  },
   {
     catalog: 'DRX029',
     title: 'Groove Control',
